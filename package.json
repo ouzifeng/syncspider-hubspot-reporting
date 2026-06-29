@@ -1,0 +1,17 @@
+{
+  "name": "hubspot-sales-slack-report",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily and weekly per-rep HubSpot sales activity reports posted to Slack, scheduled with Vercel Cron.",
+  "scripts": {
+    "owners": "node scripts/owners.js",
+    "dry:daily": "node scripts/run.js daily --dry",
+    "dry:weekly": "node scripts/run.js weekly --dry",
+    "post:daily": "node scripts/run.js daily",
+    "post:weekly": "node scripts/run.js weekly"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
